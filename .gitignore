@@ -1,4 +1,10 @@
 node_modules/
 .DS_Store
-package.lock.json
+package-lock.json
 pnpm-lock.yaml
+config.json
+.env
+.env.local
+output/
+dist/
+build/

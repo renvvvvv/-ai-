@@ -1,7 +1,7 @@
 {
-  "name": "field-starter",
+  "name": "field-demo",
   "version": "1.0.0",
-  "description": "",
+  "description": "A field shortcut plugin for Lark Base with AI integration",
   "main": "index.js",
   "scripts": {
     "start": "block-basekit-cli start:field",
@@ -9,8 +9,24 @@
     "pack": "block-basekit-cli pack:field",
     "dev": "block-basekit-cli dev:field"
   },
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "lark",
+    "base",
+    "field",
+    "plugin",
+    "ai",
+    "automation"
+  ],
+  "author": "renvvvvv",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/renvvvvv/-ai-.git"
+  },
+  "bugs": {
+    "url": "https://github.com/renvvvvv/-ai-/issues"
+  },
+  "homepage": "https://github.com/renvvvvv/-ai-#readme",
   "devDependencies": {
     "@lark-opdev/block-basekit-cli": "1.0.5"
   },
